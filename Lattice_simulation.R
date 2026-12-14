@@ -34,7 +34,7 @@ slide_prob <- 0.15
 attrac_threshold<-2
 thr <- 0.5
 thr1 <- 0.15
-potential<-read.table("data/potential.txt", sep="\t",header=T, row.names=1)
+potential<-read.table("potential.txt", sep="\t",header=T, row.names=1)
 names(potential)<-c("E_ele", "E_vdw", "sum", "direction", "slide", "seq")
 potential$score <- potential$E_vdw + potential$E_ele
 U0<-median(potential$score) 
@@ -4020,5 +4020,5 @@ plot_lattice_cluster1 <- function(df, row_matsize, col_matsize) {
 plot_lattice_cluster1(tmp_tbl1, row_matsize,col_matsize_new)
 
 
-write.table(tmp_tbl1, file = "data/result.txt", sep  = "\t",  row.names = FALSE, col.names = TRUE, quote = FALSE)
+write.table(tmp_tbl1, file = "result.txt", sep  = "\t",  row.names = FALSE, col.names = TRUE, quote = FALSE)
 
