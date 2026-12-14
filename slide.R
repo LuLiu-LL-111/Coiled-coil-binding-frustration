@@ -137,7 +137,7 @@ generate_cc_series <- function(pdb_file,
 
 
 
-setwd("data/")
+setwd("")
 generate_cc_series(
   pdb_file = "13.pdb",
   chain_A = "A",
