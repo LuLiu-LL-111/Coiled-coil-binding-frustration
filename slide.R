@@ -146,7 +146,7 @@ generate_cc_series(
   step_mode = "heptad",
   start = 0,
   scan_sign = 1,
-  out_prefix = "k1_parallel"
+  out_prefix = "13_parallel"
 )
 
 
